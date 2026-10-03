@@ -1,0 +1,1 @@
+claviger is released under the [MIT License](https://github.com/oballi/claviger/blob/main/LICENSE) · [Repository](https://github.com/oballi/claviger) · [Releases](https://github.com/oballi/claviger/releases) · [Security policy](https://github.com/oballi/claviger/blob/main/SECURITY.md)
