@@ -10,11 +10,11 @@ Without a recovery code, the vault can't be opened. Nobody can reset the passwor
 
 ### My accounts are gone after I moved the Chrome extension folder.
 
-With **Load unpacked**, the extension's data is tied to the folder. Load the extension again from the **original folder path**. If the old folder is gone, set up again and import your exported backup. See [[Installation]].
+This only affects manual installs. With **Load unpacked**, the extension's data is tied to the folder. Load the extension again from the **original folder path**. If the old folder is gone, set up again and import your exported backup. See [[Installation]].
 
 ### Firefox: the add-on is gone after a restart.
 
-Until the add-on is signed on addons.mozilla.org, Firefox only accepts it as a temporary add-on, and Firefox removes temporary add-ons when it closes. Load it again from `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on**, and keep an exported backup so you can import your accounts if they are not there.
+You installed the release zip by hand, which Firefox only accepts as a temporary add-on and removes when it closes. Install claviger from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/claviger/) instead (see "Moving from a manual install" on [[Installation]]). To keep using the zip, load it again from `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on**, and keep an exported backup so you can import your accounts if they are not there.
 
 ### The site doesn't accept my codes.
 
@@ -58,4 +58,4 @@ Nothing has been deleted. See "Damaged vault" on [[Backups and Recovery]], and t
 
 ### Where are the store versions?
 
-The Chrome Web Store and addons.mozilla.org listings are on the way. Until they are live, use [GitHub Releases](https://github.com/oballi/claviger/releases/latest).
+[Chrome Web Store](https://chromewebstore.google.com/detail/claviger/lnpdgnhoakebbhkdhchedgpfnmcpadbg) and [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/claviger/). A new release can reach the stores a few days after [GitHub Releases](https://github.com/oballi/claviger/releases), while the stores review it.

@@ -4,7 +4,7 @@
 
 **Dil:** [[English|Home]] · Türkçe
 
-> **Durum: 1.0.** claviger'ı [GitHub Releases](https://github.com/oballi/claviger/releases/latest) sayfasından indirebilirsin. Tarayıcı mağazası sayfaları hazırlanıyor. Her durumda dışa aktarılmış bir yedeğin olsun.
+> **Kur:** [Chrome Web Mağazası](https://chromewebstore.google.com/detail/claviger/lnpdgnhoakebbhkdhchedgpfnmcpadbg) · [Firefox Eklentileri](https://addons.mozilla.org/firefox/addon/claviger/)
 
 ## Öne çıkanlar
 
@@ -22,7 +22,7 @@
 
 ## Sayfalar
 
-- [[Kurulum|Installation (TR)]]: GitHub sürümünden kurulum, sağlama toplamları, güncelleme
+- [[Kurulum|Installation (TR)]]: mağaza linkleri, elle kurulumdan geçiş, GitHub sürümünden elle kurulum
 - [[Başlarken|Getting Started (TR)]]: kurulum sihirbazı ve popup'ın temelleri
 - [[Hesap ekleme|Adding Accounts (TR)]]: QR tarama, görseller, elle giriş, Steam, HOTP
 - [[Popup'ı kullanma|Using the Popup (TR)]]: kopyalama, Bu site, arama, klavye, görünümler, doldurma

@@ -10,11 +10,11 @@ Kurtarma kodu yoksa kasa açılamaz; parolayı kimse sıfırlayamaz. Dışa akta
 
 ### Chrome eklenti klasörünü taşıdım, hesaplarım gitti.
 
-**Paketlenmemiş öğe yükle** ile kurulan eklentinin verileri klasöre bağlıdır. Eklentiyi **eski klasör yolundan** yeniden yükle. Eski klasör artık yoksa yeniden kurulum yap ve dışa aktardığın yedeği içe aktar. Bkz. [[Kurulum|Installation (TR)]].
+Bu yalnızca elle kurulumda olur. **Paketlenmemiş öğe yükle** ile kurulan eklentinin verileri klasöre bağlıdır. Eklentiyi **eski klasör yolundan** yeniden yükle. Eski klasör artık yoksa yeniden kurulum yap ve dışa aktardığın yedeği içe aktar. Bkz. [[Kurulum|Installation (TR)]].
 
 ### Firefox: yeniden başlatınca eklenti kayboldu.
 
-Eklenti addons.mozilla.org'da imzalanana kadar Firefox onu yalnızca geçici eklenti olarak kabul eder ve geçici eklentileri kapanırken kaldırır. `about:debugging#/runtime/this-firefox` → **Geçici Eklenti Yükle** ile yeniden yükle; hesapların yerinde değilse içe aktarabilmek için dışa aktarılmış bir yedeğin olsun.
+Sürüm zip'ini elle kurmuşsun; Firefox onu yalnızca geçici eklenti olarak kabul eder ve kapanırken kaldırır. Bunun yerine claviger'ı [Firefox Eklentileri](https://addons.mozilla.org/firefox/addon/claviger/) sayfasından kur ([[Kurulum|Installation (TR)]] sayfasındaki "Elle kurulumdan mağaza sürümüne geçiş" bölümüne bak). Zip'i kullanmaya devam edeceksen `about:debugging#/runtime/this-firefox` → **Geçici Eklenti Yükle** ile yeniden yükle; hesapların yerinde değilse içe aktarabilmek için dışa aktarılmış bir yedeğin olsun.
 
 ### Site kodlarımı kabul etmiyor.
 
@@ -58,4 +58,4 @@ Hiçbir şey silinmedi. [[Yedekleme ve kurtarma|Backups and Recovery (TR)]] sayf
 
 ### Mağaza sürümleri nerede?
 
-Chrome Web Mağazası ve addons.mozilla.org sayfaları hazırlanıyor. Yayına girene kadar [GitHub Releases](https://github.com/oballi/claviger/releases/latest) sayfasını kullan.
+[Chrome Web Mağazası](https://chromewebstore.google.com/detail/claviger/lnpdgnhoakebbhkdhchedgpfnmcpadbg) ve [Firefox Eklentileri](https://addons.mozilla.org/firefox/addon/claviger/). Yeni bir sürüm, mağazalar onu incelerken [GitHub Releases](https://github.com/oballi/claviger/releases) sayfasından birkaç gün sonra mağazalara ulaşabilir.

@@ -2,14 +2,36 @@
 
 **Dil:** [[English|Installation]] · Türkçe
 
-Tarayıcı mağazası sayfaları yayına girene kadar claviger'ı [son GitHub sürümünden](https://github.com/oballi/claviger/releases/latest) kur.
+claviger'ı tarayıcının mağazasından kur. Mağaza sürümleri kendiliğinden güncellenir.
+
+| Tarayıcı | En düşük sürüm | Mağaza |
+| --- | --- | --- |
+| Chrome, Edge, Brave | 116 | [Chrome Web Mağazası](https://chromewebstore.google.com/detail/claviger/lnpdgnhoakebbhkdhchedgpfnmcpadbg) |
+| Firefox | 140 | [Firefox Eklentileri](https://addons.mozilla.org/firefox/addon/claviger/) |
+
+Edge'de sorulduğunda diğer mağazalardan eklentilere izin ver.
+
+Yeni bir sürüm, mağazalar onu incelerken [GitHub Releases](https://github.com/oballi/claviger/releases) sayfasından birkaç gün sonra mağazalara ulaşabilir.
+
+## Elle kurulumdan mağaza sürümüne geçiş
+
+claviger'ı bir GitHub sürümünden elle kurduysan, mağaza sürümü Chrome'da onun verilerini görmez, Firefox'ta da görmeyebilir. Hesaplarını şöyle taşı:
+
+1. Eski claviger'da: yönetim sayfası → **Yedekleme** → **Dışa aktar** → **Şifreli claviger yedeği** (bkz. [[İçe ve dışa aktarma|Import and Export (TR)]]).
+2. claviger'ı mağazadan kur ve kurulum sihirbazını tamamla.
+3. Yönetim sayfası → **Yedekleme** → **İçe aktar** → yedek dosyasını seç.
+4. Hesaplarının geldiğini kontrol et, sonra eski kopyayı kaldır (Chrome: `chrome://extensions`; Firefox: yeniden başlatınca kendiliğinden gider).
+
+## GitHub sürümünden elle kurulum
+
+Bir sürümü mağazalara ulaşmadan denemek için. Dosyaları [son GitHub sürümünden](https://github.com/oballi/claviger/releases/latest) indir.
 
 | Tarayıcı | En düşük sürüm | Sürüm dosyası |
 | --- | --- | --- |
 | Chrome, Edge, Brave | 116 | `claviger-<sürüm>-chrome.zip` |
 | Firefox | 140 | `claviger-<sürüm>-firefox.zip` |
 
-## Chrome, Edge, Brave
+### Chrome, Edge, Brave
 
 1. `claviger-<sürüm>-chrome.zip` dosyasını indir ve silmeyeceğin bir klasöre aç. Tarayıcı eklentiyi o klasörden yükler.
 2. `chrome://extensions` sayfasını aç ve **Geliştirici modu**'nu aç.
@@ -17,9 +39,9 @@ Tarayıcı mağazası sayfaları yayına girene kadar claviger'ı [son GitHub s�
 
 **Klasörün yerini değiştirme.** Eklentinin verileri bu klasöre bağlıdır. Klasörü taşır ya da adını değiştirip yeniden yüklersen tarayıcı onu başka bir eklenti sayar ve kasan orada olmaz.
 
-## Firefox
+### Firefox
 
-Eklenti addons.mozilla.org'da imzalanana kadar Firefox onu yalnızca **geçici eklenti** olarak kabul eder; Firefox kapanınca kaldırılır.
+Sürüm zip'i imzalı olmadığı için Firefox onu yalnızca **geçici eklenti** olarak kabul eder; Firefox kapanınca kaldırılır.
 
 1. `claviger-<sürüm>-firefox.zip` dosyasını indir.
 2. `about:debugging#/runtime/this-firefox` sayfasını aç.
@@ -27,7 +49,7 @@ Eklenti addons.mozilla.org'da imzalanana kadar Firefox onu yalnızca **geçici e
 
 Eklenti her yeniden başlatmada kaldırıldığı için dışa aktarılmış bir yedeğin olsun (bkz. [[Yedekleme ve kurtarma|Backups and Recovery (TR)]]).
 
-## İndirmeyi doğrula
+### İndirmeyi doğrula
 
 Her sürümde dosyaların sağlama toplamlarını listeleyen bir `SHA256SUMS.txt` vardır. İndirdiğin dosyanın toplamını onunla karşılaştır, örneğin:
 
@@ -35,7 +57,7 @@ Her sürümde dosyaların sağlama toplamlarını listeleyen bir `SHA256SUMS.txt
 sha256sum claviger-<sürüm>-chrome.zip
 ```
 
-## Yeni sürüme güncelleme
+### Elle kurulumu güncelleme
 
 1. **Önce yedek al:** yönetim sayfası → **Yedekleme** → **Dışa aktar** → **Şifreli claviger yedeği** (bkz. [[İçe ve dışa aktarma|Import and Export (TR)]]).
 2. **Chrome, Edge, Brave:** yeni sürümü **aynı klasöre** aç (eski dosyaların üzerine yaz), sonra `chrome://extensions` sayfasında claviger kartındaki yeniden yükle düğmesine tıkla. Yeni bir klasörden yükleme: eklentinin verileri klasöre bağlıdır.

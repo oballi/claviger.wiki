@@ -4,7 +4,7 @@
 
 **Language:** English · [[Türkçe|Home (TR)]]
 
-> **Status: 1.0.** Download claviger from [GitHub Releases](https://github.com/oballi/claviger/releases/latest). The browser store listings are on the way. Keep an exported backup either way.
+> **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/claviger/lnpdgnhoakebbhkdhchedgpfnmcpadbg) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/claviger/)
 
 ## Key features
 
@@ -22,7 +22,7 @@
 
 ## Pages
 
-- [[Installation]]: install from a GitHub release, checksums, updating
+- [[Installation]]: store links, moving from a manual install, manual install from a GitHub release
 - [[Getting Started]]: the setup wizard and popup basics
 - [[Adding Accounts]]: QR scan, images, manual entry, Steam, HOTP
 - [[Using the Popup]]: copy, This site, search, keyboard, view modes, autofill
